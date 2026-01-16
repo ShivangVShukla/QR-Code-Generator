@@ -1,0 +1,72 @@
+/* Dark background */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0b0f1a, #101828);
+    font-family: Poppins, sans-serif;
+}
+
+/* Glassmorphism card */
+.card {
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    text-align: center;
+    animation: fadeIn 0.7s ease;
+}
+
+.card h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Input box */
+#text {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* Button */
+#generate {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #4f9cf9;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#generate:hover {
+    background: #71afff;
+}
+
+/* QR box */
+#qr {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    animation: fadeIn 0.4s ease;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity:0; transform: scale(0.95); }
+    to { opacity:1; transform: scale(1); }
+}
